@@ -54,8 +54,8 @@ Tabelas criadas:
 # 📈 Próximas Etapas
 
 - [x] Modelagem do banco
-- [ ] Importação dos dados
-- [ ] Consultas SQL
+- [x] Importação dos dados
+- [x] Consultas SQL
 - [ ] Análise exploratória
 - [ ] KPIs
 - [ ] Dashboard Power BI
